@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <button class="logout" onclick="logout()">Logout</button>
+  <h2>Search Movies</h2>
+  <input type="text" id="movieName" placeholder="Enter movie name">
+  <button onclick="searchMovie()">Search</button>
+
+  <!-- IMPORTANT LINE -->
+  <div id="result" class="movies-container"></div>
+</div>
+
+<script src="movie.js"></script>
+</body>
+</html>
